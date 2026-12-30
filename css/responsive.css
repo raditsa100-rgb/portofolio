@@ -1,0 +1,13 @@
+@media (max-width: 900px) {
+  section { padding: 90px 6vw; }
+  .glass { padding: 22px; }
+  .planet-1 { width: 90px; height: 90px; }
+  .planet-4 { width: 140px; height: 140px; }
+}
+@media (max-width: 600px) {
+  section { padding: 80px 5vw; }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .btn { width: 100%; text-align: center; }
+  .card-thumb { height: 130px; }
+  .contact-list li { flex-direction: column; gap: 4px; }
+}

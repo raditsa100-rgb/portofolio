@@ -1,0 +1,23 @@
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+h1, h2, h3 { font-weight: 700; letter-spacing: 0.5px; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.1; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); margin-bottom: 24px; }
+.accent { color: var(--accent2); }
+.muted  { color: var(--muted); }
+footer {
+  padding: 40px var(--space-section-x);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(120, 140, 255, 0.12);
+  position: relative;
+  z-index: 3;
+}
+.back-to-top { display: inline-block; margin-top: 12px; color: var(--accent2); font-size: 0.85rem; }
+.back-to-top:hover { text-decoration: underline; }

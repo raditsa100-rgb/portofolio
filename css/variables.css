@@ -1,0 +1,15 @@
+:root {
+  --bg: #05060f;
+  --text: #e8ecff;
+  --muted: #9aa4c7;
+  --accent: #7c5cff;
+  --accent2: #2ee6c9;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+  --space-section-y: 110px;
+  --space-section-x: 8vw;
+  --space-card: 28px 32px;
+  --gap-grid: 22px;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --transition: 0.35s ease;
+}
