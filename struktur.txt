@@ -1,0 +1,40 @@
+portofolio-pribadi/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   ├── reset.css
+│   ├── variables.css
+│   ├── base.css
+│   ├── layout.css
+│   ├── components.css
+│   ├── animations.css
+│   └── responsive.css
+│
+├── js/
+│   ├── starfield.js
+│   ├── planets.js
+│   ├── nebula.js
+│   ├── reveal.js
+│   └── main.js
+│
+├── assets/
+│   ├── images/
+│   │   ├── profile.jpg
+│   │   ├── project-1.jpg
+│   │   ├── project-2.jpg
+│   │   └── project-3.jpg
+│   │
+│   ├── icons/
+│   │   ├── github.svg
+│   │   ├── linkedin.svg
+│   │   ├── instagram.svg
+│   │   └── email.svg
+│   │
+│   └── fonts/
+│       └── (font lokal jika ada)
+│
+└── docs/
+    ├── wireframe.png
+    └── catatan-konten.md
